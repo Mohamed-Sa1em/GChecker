@@ -29,4 +29,4 @@ Exit codes: 0 clean, 1 rule violations found, 2 syntax error.
 
 ## Design notes and limits
 
-Fill this in as you build (see the project log template in the plan doc).
+Fill this in as you build 
