@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gcheck"
+version = "0.1.0"
+description = "A checker for a strict, GCULpy-inspired Python subset, built on the ast module"
+requires-python = ">=3.10"
+
+[project.scripts]
+gcheck = "gcheck.cli:main"
+
+[tool.setuptools]
+packages = ["gcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
